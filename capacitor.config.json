@@ -1,0 +1,8 @@
+{
+  "appId": "com.goldy86.countdown",
+  "appName": "COUNTDOWN",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
